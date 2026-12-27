@@ -1,0 +1,19 @@
+{
+  "name": "Smart Money Tracker",
+  "short_name": "Money Tracker",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f8",
+  "theme_color": "#145bc7",
+  "description": "Offline-first personal expense tracker",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
