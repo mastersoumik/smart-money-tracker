@@ -1,17 +1,1 @@
-{
-  "name": "My My Money",
-  "short_name": "My Money",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "theme_color": "#103b67",
-  "background_color": "#edf3f8",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"name":"My Money Secure","short_name":"My Money","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#eef4f9","theme_color":"#103b67","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
